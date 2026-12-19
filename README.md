@@ -1,9 +1,8 @@
 Data and simulations for the article titled "Formation of Artificial Neural Assemblies by Biologically Plausible Inhibition Mechanisms"  
 Arxiv: https://arxiv.org/pdf/2603.12416
 
-1. AC.py: Corresponds to the simulation code.
-2. plots_stat: Plots and statistical tests of the data.
-3. data_code: Simulation data.
+1. Images_PLOS: All images with .TIF format.
+2. Data_Code_PLOS: Simulation data and codes (Just extract and run. Dont need move files.py to other folders.)
 
 The ‘plots_stat’ file must be in the same folder as the ‘data_code’ data.
 
