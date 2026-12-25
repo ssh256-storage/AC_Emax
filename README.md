@@ -4,9 +4,6 @@ Data and simulations for the article titled "Toward an Assembly Calculus based o
 1. Images_PLOS: All images with .TIF format.
 2. Data_Code_PLOS: Simulation data and codes (Just extract and run. Dont need move files.py to other folders.)
 
-The ‘plots_stat’ file must be in the same folder as the ‘data_code’ data.
-
-
 **Python:** Version 3.13.12  
 **Pandas:** Version 2.3.3  
 **Matplotlib:** Version 3.10.6  
