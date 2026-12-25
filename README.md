@@ -1,5 +1,5 @@
-Data and simulations for the article titled "Formation of Artificial Neural Assemblies by Biologically Plausible Inhibition Mechanisms"  
-Arxiv: https://arxiv.org/pdf/2603.12416
+Data and simulations for the article titled "Toward an Assembly Calculus based on Biologically Plausible Competition"  
+
 
 1. Images_PLOS: All images with .TIF format.
 2. Data_Code_PLOS: Simulation data and codes (Just extract and run. Dont need move files.py to other folders.)
